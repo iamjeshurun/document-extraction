@@ -16,3 +16,25 @@ GitHub Actions runs `make m2` in the repository's Docker test image for pull req
 `make m3` compares two field extraction paths on the same Tesseract output and writes `reports/m3.json`. Training uses label strings only. The committed held-out fixture has two synthetic layouts with different typefaces, ordering and positioning, reserved from training. This exercises layout separation and scoring. Evaluation on independently sourced forms remains outstanding.
 
 [PR #5 functional CI](https://github.com/iamjeshurun/document-extraction/actions/runs/48722876168) passed `make m3`. On four synthetic holdout documents, the trained extractor got 16/16 fields and all four routes correct. Frozen rules got 0/16 fields. Independently sourced layouts remain an evaluation gap.
+
+## Real-document evaluation
+
+`make cord` scores both extractors on the CORD v2 test split: 100 real receipts, CC BY 4.0, pinned revision `7f0115a`. CORD is never used for training, so every receipt is a held-out layout. CORD has no invoice reference, so the reference field is not scored and neither extractor can accept a receipt.
+
+| text source / method | subtotal | tax | total | wrongly accepted |
+|---|---|---|---|---|
+| Tesseract / rules | 0/64 | 0/40 | 0/95 | 0 |
+| Tesseract / trained | 0/64 | 0/40 | 0/95 | 0 |
+| annotated words / rules | 1/64 | 0/40 | 1/95 | 0 |
+| annotated words / trained | 1/64 | 0/40 | 0/95 | 0 |
+
+Both extractors fail end to end, even on perfect text, because both only read amounts written as `123.45`. Only 7 of the 201 annotated CORD amounts end in two decimals; the rest look like `45,500`, `60.000` or `11000`. Tesseract also garbles many photographed receipts.
+
+Label recognition on CORD's printed key text, where the trained classifier does generalize better than the rules:
+
+| method | subtotal | tax | total |
+|---|---|---|---|
+| rules | 33/61 | 6/45 | 71/95 |
+| trained | 43/61 | 13/45 | 92/95 |
+
+The trained classifier also mislabels more: 17 subtotal keys go to the wrong field, against 2 for the rules. Tax keys such as `PB1 (10%)` and `Pajak` are mostly missed by both. Nothing was wrongly accepted, so review routing stayed safe on real data.

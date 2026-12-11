@@ -20,6 +20,7 @@ TRAIN = {
     "total_cents": ("Total", "Grand total", "Amount due"),
 }
 TRAIN_SOURCE = "synthetic-training-labels-v1"
+CONFIDENCE = 0.65
 HOLDOUT = Path(__file__).with_name("m3_holdout.json")
 LINE = re.compile(r"^\s*([A-Za-z][A-Za-z ]*?)[\s:#]+(\$?[0-9]+\.[0-9]{2}|[A-Za-z][A-Za-z0-9-]{2,})\s*$")
 
@@ -66,7 +67,7 @@ def extract_fields(text, predict):
         return {"fields": {}, "status": "review"}
     candidates = defaultdict(list)
     for (label, raw), (field, confidence) in zip(matches, predict([label for label, _ in matches])):
-        if confidence < 0.65:
+        if confidence < CONFIDENCE:
             continue
         is_money = "." in raw
         if is_money == (field != "reference"):
