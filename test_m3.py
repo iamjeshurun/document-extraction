@@ -8,6 +8,6 @@ class M3FunctionalTest(unittest.TestCase):
         report = run()
         self.assertEqual(report["documents"], 4)
         self.assertEqual(report["fields"], 16)
-        for run in ("rules", "trained"):
-            self.assertEqual(report["totals"][run]["incorrectly_accepted"], 0)
+        for method in ("rules", "trained"):
+            self.assertEqual(report["totals"][method]["incorrectly_accepted"], 0)
         self.assertGreaterEqual(report["totals"]["trained"]["exact_and_correct_route"], 1)
