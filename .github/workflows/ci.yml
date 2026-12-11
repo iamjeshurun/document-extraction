@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  functional:
+    name: Functional tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build test image
+        run: docker build --tag codex-document-extraction-functional .
+      - name: Run functional milestones
+        run: docker run --rm --volume "$PWD:/work" codex-document-extraction-functional make m2
