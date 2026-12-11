@@ -14,3 +14,5 @@ GitHub Actions runs `make m2` in the repository's Docker test image for pull req
 ## M3 functional comparison
 
 `make m3` compares two field extraction paths on the same Tesseract output and writes `reports/m3.json`. Training uses label strings only. The committed held-out fixture has two synthetic layouts with different typefaces, ordering and positioning, reserved from training. This exercises layout separation and scoring. Evaluation on independently sourced forms remains outstanding.
+
+[PR #5 functional CI](https://github.com/iamjeshurun/document-extraction/actions/runs/48722876168) passed `make m3`. On four synthetic holdout documents, the trained extractor got 16/16 fields and all four routes correct. Frozen rules got 0/16 fields. Independently sourced layouts remain an evaluation gap.
