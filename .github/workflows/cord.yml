@@ -5,6 +5,8 @@ on:
       - ".github/workflows/cord.yml"
       - "amounts.py"
       - "extract.py"
+      - "receipt_ocr.py"
+      - "test_receipt_ocr.py"
       - "m3.py"
       - "cord_eval.py"
       - "compare_cord.py"
@@ -33,13 +35,15 @@ jobs:
           sudo apt-get install -y tesseract-ocr tesseract-ocr-eng
           python -m pip install pillow pyarrow
           python -m pip install --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple 'torch==2.9.1+cpu'
-      - name: Compare the same CORD data and OCR output
+      - name: Run functional checks
+        run: make m3-real
+      - name: Compare OCR results on the same CORD receipts
         run: |
-          git worktree add --detach "$RUNNER_TEMP/cord-before" 15c56ad3b0e7d390608cf92f8ba9c88435e058cd
+          git worktree add --detach "$RUNNER_TEMP/cord-before" 1947cfd326f02e740e008893204521b1a1506b88
           python download_cord.py --out "$RUNNER_TEMP/cord-data"
           python "$RUNNER_TEMP/cord-before/cord_eval.py" --data "$RUNNER_TEMP/cord-data" --ocr-cache "$RUNNER_TEMP/cord-ocr" --output "$RUNNER_TEMP/before.json"
-          python cord_eval.py --data "$RUNNER_TEMP/cord-data" --ocr-cache "$RUNNER_TEMP/cord-ocr" --output "$RUNNER_TEMP/after.json"
-          python compare_cord.py "$RUNNER_TEMP/before.json" "$RUNNER_TEMP/after.json" | tee "$RUNNER_TEMP/cord-amount-comparison.md" "$GITHUB_STEP_SUMMARY"
+          python cord_eval.py --receipt-ocr --data "$RUNNER_TEMP/cord-data" --ocr-cache "$RUNNER_TEMP/cord-ocr" --output "$RUNNER_TEMP/after.json"
+          python compare_cord.py "$RUNNER_TEMP/before.json" "$RUNNER_TEMP/after.json" | tee "$RUNNER_TEMP/cord-ocr-comparison.md" "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: cord-amount-comparison

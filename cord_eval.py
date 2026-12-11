@@ -100,13 +100,13 @@ def load(data_dir):
         yield doc_id, image, json.loads((data_dir / f"{doc_id}.json").read_text())
 
 
-def ocr_text(image, cache_dir):
+def ocr_text(image, cache_dir, *, receipt_ocr=False):
     if cache_dir is None:
-        return read_document(image)
-    cached = cache_dir / f"{image.stem}.txt"
+        return read_document(image, receipt_ocr=receipt_ocr)
+    cached = cache_dir / ("receipt-v1" if receipt_ocr else ".") / f"{image.stem}.txt"
     if not cached.exists():
-        cache_dir.mkdir(parents=True, exist_ok=True)
-        cached.write_text(read_document(image))
+        cached.parent.mkdir(parents=True, exist_ok=True)
+        cached.write_text(read_document(image, receipt_ocr=receipt_ocr))
     return cached.read_text()
 
 
@@ -128,7 +128,7 @@ def summarize(details):
     return totals
 
 
-def run(data_dir=DATA, limit=None, ocr_cache=None):
+def run(data_dir=DATA, limit=None, ocr_cache=None, *, receipt_ocr=False):
     manifest = json.loads((data_dir / "MANIFEST.json").read_text())
     predict = train()
     details, labels = [], {m: defaultdict(lambda: {"labels": 0, "correct": 0, "wrong": 0, "unassigned": 0})
@@ -138,7 +138,7 @@ def run(data_dir=DATA, limit=None, ocr_cache=None):
             break
         expected = expected_fields(truth)
         row = {"id": doc_id, "expected": {k: str(v) for k, v in expected.items()}}
-        for source, text in (("tesseract", ocr_text(image, ocr_cache)), ("gt_words", gt_text(truth))):
+        for source, text in (("tesseract", ocr_text(image, ocr_cache, receipt_ocr=receipt_ocr)), ("gt_words", gt_text(truth))):
             row[source] = {"rules": score(verify(text), expected),
                            "trained": score(extract_fields(text, predict), expected)}
         details.append(row)
@@ -184,8 +184,9 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=Path("reports/cord.json"))
     parser.add_argument("--ocr-cache", type=Path, default=Path("data/cord-v2/tesseract"))
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--receipt-ocr", action="store_true")
     args = parser.parse_args()
-    report = run(args.data, args.limit, args.ocr_cache)
+    report = run(args.data, args.limit, args.ocr_cache, receipt_ocr=args.receipt_ocr)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
     args.output.with_suffix(".md").write_text(markdown(report))
