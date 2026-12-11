@@ -2,6 +2,7 @@
 import argparse
 import json
 import re
+import subprocess
 from pathlib import Path
 
 PATTERNS = {
@@ -34,7 +35,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("document", type=Path)
     args = parser.parse_args()
-    result = verify(args.document.read_text(encoding="utf-8"))
+    if args.document.suffix.lower() == ".txt":
+        text = args.document.read_text(encoding="utf-8")
+    else:
+        ocr = subprocess.run(
+            ["tesseract", str(args.document.resolve()), "stdout", "-l", "eng", "--psm", "6"],
+            capture_output=True, text=True, timeout=30, check=False,
+        )
+        if ocr.returncode:
+            parser.exit(1, "OCR failed: " + ocr.stderr)
+        text = ocr.stdout
+    result = verify(text)
     print(json.dumps(result, sort_keys=True))
     return 0 if result["status"] == "accepted" else 2
 
