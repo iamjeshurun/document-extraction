@@ -63,7 +63,7 @@ class CordEvaluationTest(unittest.TestCase):
         for method in ("rules", "trained"):
             fields = report["totals"][f"gt_words/{method}"]["fields"]
             self.assertEqual({f: s["correct"] for f, s in fields.items()},
-                             {"subtotal_cents": 1, "tax_cents": 1, "total_cents": 1})
+                             {"subtotal_cents": 2, "tax_cents": 1, "total_cents": 2})
         labels = report["label_classification"]
         self.assertEqual(labels["rules"]["tax_cents"]["correct"], 1)
         self.assertEqual(labels["trained"]["total_cents"]["correct"], 2)

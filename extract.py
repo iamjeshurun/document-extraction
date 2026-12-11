@@ -5,11 +5,13 @@ import re
 import subprocess
 from pathlib import Path
 
+from amounts import AMOUNT_TOKEN, parse_amount_cents
+
 PATTERNS = {
     "reference": r"^[ \t]*(?:invoice|reference)[ \t]*[:#]?[ \t]+([A-Z][A-Z0-9-]{2,})[ \t]*$",
-    "subtotal_cents": r"^[ \t]*subtotal[ \t]*:?[ \t]+\$?([0-9]+\.[0-9]{2})[ \t]*$",
-    "tax_cents": r"^[ \t]*tax[ \t]*:?[ \t]+\$?([0-9]+\.[0-9]{2})[ \t]*$",
-    "total_cents": r"^[ \t]*total[ \t]*:?[ \t]+\$?([0-9]+\.[0-9]{2})[ \t]*$",
+    "subtotal_cents": rf"^[ \t]*subtotal(?:[ \t]*:[ \t]*|[ \t]+)({AMOUNT_TOKEN})[ \t]*$",
+    "tax_cents": rf"^[ \t]*tax(?:[ \t]*:[ \t]*|[ \t]+)({AMOUNT_TOKEN})[ \t]*$",
+    "total_cents": rf"^[ \t]*total(?:[ \t]*:[ \t]*|[ \t]+)({AMOUNT_TOKEN})[ \t]*$",
 }
 
 
@@ -19,11 +21,14 @@ def verify(text):
     for field, pattern in PATTERNS.items():
         matches = [re.fullmatch(pattern, line, re.IGNORECASE | re.ASCII) for line in text.splitlines()]
         values = [match.group(1) for match in matches if match]
+        if field.endswith("_cents"):
+            values = [cents for value in values if (cents := parse_amount_cents(value)) is not None]
+        else:
+            values = [value.upper() for value in values]
         if len(values) != 1:
             errors.append(f"{field}: expected one value, found {len(values)}")
             continue
-        raw = values[0]
-        fields[field] = int(raw.replace(".", "")) if field.endswith("_cents") else raw.upper()
+        fields[field] = values[0]
 
     required = {"subtotal_cents", "tax_cents", "total_cents"}
     if required <= fields.keys() and fields["subtotal_cents"] + fields["tax_cents"] != fields["total_cents"]:
