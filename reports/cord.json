@@ -1,0 +1,4431 @@
+{
+  "cases": [
+    {
+      "expected": {
+        "subtotal_cents": "60000",
+        "tax_cents": "5455",
+        "total_cents": "60000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-000",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "wrong",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "wrong",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "91000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-001",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "28000",
+        "total_cents": "28000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-002",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "11000",
+        "total_cents": "11000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-003",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "194000",
+        "total_cents": "174600"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-004",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "28182",
+        "tax_cents": "2818",
+        "total_cents": "31000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-005",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "46000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-006",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "100909",
+        "tax_cents": "10091",
+        "total_cents": "111000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-007",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "45455",
+        "tax_cents": "4545",
+        "total_cents": "50000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-008",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "36000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-009",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "17000",
+        "total_cents": "17000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-010",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "230000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-011",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "120000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-012",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "tax_cents": "4664",
+        "total_cents": "51300"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-013",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "238000",
+        "tax_cents": "25585",
+        "total_cents": "281435"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-014",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "63000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-015",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "63636",
+        "tax_cents": "6364",
+        "total_cents": "70000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-016",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "91000",
+        "total_cents": "91000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-017",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "156000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-018",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "160000",
+        "tax_cents": "16000",
+        "total_cents": "176000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-019",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "325600",
+        "tax_cents": "34351",
+        "total_cents": "377859"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-020",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "38000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-021",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "40000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-022",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "63000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-023",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "118000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-024",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "43000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-025",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "138000",
+        "total_cents": "138000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-026",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "56000",
+        "tax_cents": "5600",
+        "total_cents": "61600"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-027",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "369000",
+        "tax_cents": "38745",
+        "total_cents": "426195"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-028",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "132636",
+        "tax_cents": "13264",
+        "total_cents": "145900"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-029",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "28636",
+        "tax_cents": "2864",
+        "total_cents": "31500"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-030",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "85500",
+        "tax_cents": "18126",
+        "total_cents": "113886"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-031",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "24000",
+        "total_cents": "24000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-032",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "117500",
+        "tax_cents": "19557",
+        "total_cents": "148127"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-033",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "85000",
+        "tax_cents": "8500",
+        "total_cents": "93500"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-034",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "54000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-035",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "40000",
+        "total_cents": "40000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-036",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {},
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-037",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "561800",
+        "tax_cents": "60394",
+        "total_cents": "664329"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-038",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {},
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-039",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "68000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-040",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "316017.00",
+        "total_cents": "365000.00"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "correct",
+            "total_cents": "correct"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "correct",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-041",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "wrong"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "15000",
+        "tax_cents": "1500",
+        "total_cents": "16500"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-042",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "165000.00",
+        "tax_cents": "15000.00",
+        "total_cents": "165000.00"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-043",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "30000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-044",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "88000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-045",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "40000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-046",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "63000.00"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "wrong"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-047",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "wrong"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "22728",
+        "tax_cents": "2272",
+        "total_cents": "25000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-048",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "23000",
+        "total_cents": "23000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-049",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "17727",
+        "tax_cents": "1773",
+        "total_cents": "19500"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-050",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "303646",
+        "tax_cents": "30365",
+        "total_cents": "334000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-051",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "40000",
+        "total_cents": "40000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-052",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "107000",
+        "tax_cents": "11235",
+        "total_cents": "123585"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-053",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "10000",
+        "total_cents": "10000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-054",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "54000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-055",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "8181",
+        "tax_cents": "818",
+        "total_cents": "8999"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-056",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {},
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-057",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "55000",
+        "tax_cents": "5500",
+        "total_cents": "60500"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-058",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "618490",
+        "tax_cents": "61849",
+        "total_cents": "680500"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-059",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "26250",
+        "total_cents": "26250"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-060",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "24500",
+        "total_cents": "24500"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-061",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "48000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-062",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "57000",
+        "total_cents": "57000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-063",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "16000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-064",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "13000",
+        "total_cents": "13000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-065",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "36364",
+        "tax_cents": "3636",
+        "total_cents": "40000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-066",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "9500.00"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-067",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "20000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-068",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "74000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-069",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "1343000",
+        "tax_cents": "142358",
+        "total_cents": "1565938"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-070",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "198000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-071",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "15909",
+        "tax_cents": "1591",
+        "total_cents": "17500"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-072",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "22000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-073",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "278000",
+        "tax_cents": "30024",
+        "total_cents": "330264"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-074",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "256363",
+        "tax_cents": "25637",
+        "total_cents": "282000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-075",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {},
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-076",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {},
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "17000",
+        "total_cents": "17000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-077",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "30000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-078",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "22000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-079",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "25000",
+        "total_cents": "25000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-080",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "50000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-081",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "385000",
+        "total_cents": "385000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-082",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "20909",
+        "tax_cents": "2091",
+        "total_cents": "23000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-083",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "36000",
+        "tax_cents": "3600",
+        "total_cents": "39600"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-084",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "179500",
+        "tax_cents": "17950",
+        "total_cents": "197450"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-085",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "22000",
+        "total_cents": "22000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-086",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "36500",
+        "tax_cents": "3650",
+        "total_cents": "40150"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-087",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "47000",
+        "total_cents": "47000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-088",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "40000",
+        "total_cents": "40000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-089",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "26818",
+        "tax_cents": "2681",
+        "total_cents": "29500"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-090",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "21000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-091",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "240000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-092",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "16363",
+        "tax_cents": "1636",
+        "total_cents": "17999"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-093",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "119000",
+        "tax_cents": "12733",
+        "total_cents": "140063"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-094",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "56181",
+        "tax_cents": "5618",
+        "total_cents": "61799"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-095",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "41000",
+        "total_cents": "41000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-096",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "total_cents": "55000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-097",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "215000",
+        "tax_cents": "22790",
+        "total_cents": "250690"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-098",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "tax_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    },
+    {
+      "expected": {
+        "subtotal_cents": "68180",
+        "total_cents": "75000"
+      },
+      "gt_words": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      },
+      "id": "cord-test-099",
+      "tesseract": {
+        "rules": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        },
+        "trained": {
+          "accepted": false,
+          "fields": {
+            "subtotal_cents": "missing",
+            "total_cents": "missing"
+          },
+          "incorrectly_accepted": false
+        }
+      }
+    }
+  ],
+  "data": {
+    "attribution": "CORD: A Consolidated Receipt Dataset for Post-OCR Parsing. Park, Shin, Lee, Lee, Surh, Seo and Lee. Document Intelligence Workshop at NeurIPS 2019. https://github.com/clovaai/cord",
+    "dataset": "naver-clova-ix/cord-v2",
+    "license": "CC BY 4.0",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "split": "test"
+  },
+  "documents": 100,
+  "held_out": "CORD is not used for training; the trained extractor is fit on synthetic label strings only",
+  "label_classification": {
+    "rules": {
+      "subtotal_cents": {
+        "correct": 33,
+        "labels": 61,
+        "unassigned": 26,
+        "wrong": 2
+      },
+      "tax_cents": {
+        "correct": 6,
+        "labels": 45,
+        "unassigned": 39,
+        "wrong": 0
+      },
+      "total_cents": {
+        "correct": 71,
+        "labels": 95,
+        "unassigned": 24,
+        "wrong": 0
+      }
+    },
+    "trained": {
+      "subtotal_cents": {
+        "correct": 43,
+        "labels": 61,
+        "unassigned": 1,
+        "wrong": 17
+      },
+      "tax_cents": {
+        "correct": 13,
+        "labels": 45,
+        "unassigned": 29,
+        "wrong": 3
+      },
+      "total_cents": {
+        "correct": 92,
+        "labels": 95,
+        "unassigned": 2,
+        "wrong": 1
+      }
+    }
+  },
+  "not_scored": {
+    "reference": "CORD receipts carry no invoice reference annotation"
+  },
+  "totals": {
+    "gt_words/rules": {
+      "accepted": 0,
+      "fields": {
+        "subtotal_cents": {
+          "applicable": 64,
+          "correct": 1,
+          "missing": 63,
+          "wrong": 0
+        },
+        "tax_cents": {
+          "applicable": 40,
+          "correct": 0,
+          "missing": 40,
+          "wrong": 0
+        },
+        "total_cents": {
+          "applicable": 95,
+          "correct": 1,
+          "missing": 94,
+          "wrong": 0
+        }
+      },
+      "incorrectly_accepted": 0
+    },
+    "gt_words/trained": {
+      "accepted": 0,
+      "fields": {
+        "subtotal_cents": {
+          "applicable": 64,
+          "correct": 1,
+          "missing": 63,
+          "wrong": 0
+        },
+        "tax_cents": {
+          "applicable": 40,
+          "correct": 0,
+          "missing": 40,
+          "wrong": 0
+        },
+        "total_cents": {
+          "applicable": 95,
+          "correct": 0,
+          "missing": 94,
+          "wrong": 1
+        }
+      },
+      "incorrectly_accepted": 0
+    },
+    "tesseract/rules": {
+      "accepted": 0,
+      "fields": {
+        "subtotal_cents": {
+          "applicable": 64,
+          "correct": 0,
+          "missing": 64,
+          "wrong": 0
+        },
+        "tax_cents": {
+          "applicable": 40,
+          "correct": 0,
+          "missing": 39,
+          "wrong": 1
+        },
+        "total_cents": {
+          "applicable": 95,
+          "correct": 0,
+          "missing": 95,
+          "wrong": 0
+        }
+      },
+      "incorrectly_accepted": 0
+    },
+    "tesseract/trained": {
+      "accepted": 0,
+      "fields": {
+        "subtotal_cents": {
+          "applicable": 64,
+          "correct": 0,
+          "missing": 64,
+          "wrong": 0
+        },
+        "tax_cents": {
+          "applicable": 40,
+          "correct": 0,
+          "missing": 39,
+          "wrong": 1
+        },
+        "total_cents": {
+          "applicable": 95,
+          "correct": 0,
+          "missing": 93,
+          "wrong": 2
+        }
+      },
+      "incorrectly_accepted": 0
+    }
+  }
+}

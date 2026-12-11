@@ -13,4 +13,4 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: docker build --tag codex-document-extraction-functional .
-      - run: docker run --rm --volume "$PWD:/work" codex-document-extraction-functional make m3
+      - run: docker run --rm --volume "$PWD:/work" codex-document-extraction-functional make m3-real
