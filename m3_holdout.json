@@ -1,0 +1,158 @@
+[
+  {
+    "id": "NORTH-51",
+    "source_layout": "north-catalog-grid",
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "lines": [
+      [
+        90,
+        28,
+        "NORTH SUPPLY"
+      ],
+      [
+        140,
+        110,
+        "Invoice reference: NORTH-51"
+      ],
+      [
+        140,
+        180,
+        "Net subtotal: $80.00"
+      ],
+      [
+        140,
+        235,
+        "Sales tax: $6.35"
+      ],
+      [
+        140,
+        350,
+        "Grand total: $86.35"
+      ]
+    ],
+    "expected": {
+      "reference": "NORTH-51",
+      "subtotal_cents": 8000,
+      "tax_cents": 635,
+      "total_cents": 8635
+    },
+    "status": "accepted"
+  },
+  {
+    "id": "NORTH-53",
+    "source_layout": "north-catalog-grid",
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "lines": [
+      [
+        90,
+        28,
+        "NORTH SUPPLY"
+      ],
+      [
+        140,
+        110,
+        "Invoice reference: NORTH-53"
+      ],
+      [
+        140,
+        180,
+        "Net subtotal: $50.00"
+      ],
+      [
+        140,
+        235,
+        "Sales tax: $2.50"
+      ],
+      [
+        140,
+        350,
+        "Grand total: $54.00"
+      ]
+    ],
+    "expected": {
+      "reference": "NORTH-53",
+      "subtotal_cents": 5000,
+      "tax_cents": 250,
+      "total_cents": 5400
+    },
+    "status": "review"
+  },
+  {
+    "id": "SOUTH-62",
+    "source_layout": "south-statement-footer",
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+    "lines": [
+      [
+        65,
+        55,
+        "Account statement"
+      ],
+      [
+        65,
+        132,
+        "Amount due: $13.50"
+      ],
+      [
+        65,
+        202,
+        "Tax amount: $1.50"
+      ],
+      [
+        65,
+        270,
+        "Subtotal amount: $12.00"
+      ],
+      [
+        65,
+        410,
+        "Reference number: SOUTH-62"
+      ]
+    ],
+    "expected": {
+      "reference": "SOUTH-62",
+      "subtotal_cents": 1200,
+      "tax_cents": 150,
+      "total_cents": 1350
+    },
+    "status": "accepted"
+  },
+  {
+    "id": "SOUTH-64",
+    "source_layout": "south-statement-footer",
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+    "lines": [
+      [
+        65,
+        55,
+        "Account statement"
+      ],
+      [
+        65,
+        132,
+        "Amount due: $32.40"
+      ],
+      [
+        65,
+        202,
+        "Tax amount: $2.40"
+      ],
+      [
+        65,
+        270,
+        "Subtotal amount: $30.00"
+      ],
+      [
+        65,
+        410,
+        "Reference number: SOUTH-64"
+      ]
+    ],
+    "expected": {
+      "reference": "SOUTH-64",
+      "subtotal_cents": 3000,
+      "tax_cents": 240,
+      "total_cents": 3240
+    },
+    "status": "accepted"
+  }
+]
