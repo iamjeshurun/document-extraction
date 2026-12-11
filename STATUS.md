@@ -17,7 +17,7 @@ GitHub Actions runs `make m2` in the repository's Docker test image for pull req
 
 [PR #5 functional CI](https://github.com/iamjeshurun/document-extraction/actions/runs/48722876168) passed `make m3`. On four synthetic holdout documents, the trained extractor got 16/16 fields and all four routes correct. Frozen rules got 0/16 fields. Independently sourced layouts remain an evaluation gap.
 
-## Real-document evaluation
+## Real-document evaluation (PR #6 baseline)
 
 `make cord` scores both extractors on the CORD v2 test split: 100 real receipts, CC BY 4.0, pinned revision `7f0115a`. CORD is never used for training, so every receipt is a held-out layout. CORD has no invoice reference, so the reference field is not scored and neither extractor can accept a receipt.
 
@@ -38,3 +38,16 @@ Label recognition on CORD's printed key text, where the trained classifier does 
 | trained | 43/61 | 13/45 | 92/95 |
 
 The trained classifier also mislabels more: 17 subtotal keys go to the wrong field, against 2 for the rules. Tax keys such as `PB1 (10%)` and `Pajak` are mostly missed by both. Nothing was wrongly accepted, so review routing stayed safe on real data.
+
+## Locale-aware amount parsing
+
+Paired [cloud CORD evaluation](https://github.com/iamjeshurun/document-extraction/actions/runs/48802472225) used all 100 pinned test receipts, the same ground truth and Tesseract cache, and the PR #6 revision `15c56ad` as the before case. Ninety-five receipts had a scorable total.
+
+| Text source / extractor | Total before | Total after |
+| --- | ---: | ---: |
+| Tesseract / rules | 0/95 | 9/95 |
+| Tesseract / trained | 0/95 | 14/95 |
+| Annotated words / rules | 1/95 | 58/95 |
+| Annotated words / trained | 0/95 | 52/95 |
+
+The functional workflow passed `make m3-real`, including locale parser tests and synthetic CORD scoring. Normalized amounts use integer hundredths. The paired evaluation does not change label recognition or the annotated ground truth. CORD lacks a required reference field, so these are total-field accuracy results.

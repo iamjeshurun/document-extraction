@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 import torch
 from torch import nn
 
+from amounts import AMOUNT_TOKEN, parse_amount_cents
 from extract import verify, read_document
 
 FIELDS = ("reference", "subtotal_cents", "tax_cents", "total_cents")
@@ -22,7 +23,8 @@ TRAIN = {
 TRAIN_SOURCE = "synthetic-training-labels-v1"
 CONFIDENCE = 0.65
 HOLDOUT = Path(__file__).with_name("m3_holdout.json")
-LINE = re.compile(r"^\s*([A-Za-z][A-Za-z ]*?)[\s:#]+(\$?[0-9]+\.[0-9]{2}|[A-Za-z][A-Za-z0-9-]{2,})\s*$")
+REFERENCE = r"[A-Za-z][A-Za-z0-9-]{2,}"
+LINE = re.compile(rf"^[ \t]*([A-Za-z][A-Za-z ]*?)(?:[ \t]*[:#][ \t]*|[ \t]+)({AMOUNT_TOKEN}|{REFERENCE})[ \t]*$", re.IGNORECASE)
 
 
 def grams(label):
@@ -69,9 +71,11 @@ def extract_fields(text, predict):
     for (label, raw), (field, confidence) in zip(matches, predict([label for label, _ in matches])):
         if confidence < CONFIDENCE:
             continue
-        is_money = "." in raw
-        if is_money == (field != "reference"):
-            candidates[field].append(int(raw.replace("$", "").replace(".", "")) if is_money else raw.upper())
+        if field == "reference":
+            if re.fullmatch(REFERENCE, raw):
+                candidates[field].append(raw.upper())
+        elif (cents := parse_amount_cents(raw)) is not None:
+            candidates[field].append(cents)
     values = {field: items[0] for field, items in candidates.items() if len(items) == 1}
     accepted = set(values) == set(FIELDS) and values["subtotal_cents"] + values["tax_cents"] == values["total_cents"]
     return {"fields": values, "status": "accepted" if accepted else "review"}

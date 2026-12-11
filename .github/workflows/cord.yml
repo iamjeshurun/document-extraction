@@ -1,0 +1,46 @@
+name: Paired CORD evaluation
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/cord.yml"
+      - "amounts.py"
+      - "extract.py"
+      - "m3.py"
+      - "cord_eval.py"
+      - "compare_cord.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  total-accuracy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: "1"
+      OMP_THREAD_LIMIT: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Set up OCR and evaluation dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng
+          python -m pip install pillow pyarrow
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple 'torch==2.9.1+cpu'
+      - name: Compare the same CORD data and OCR output
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/cord-before" 15c56ad3b0e7d390608cf92f8ba9c88435e058cd
+          python download_cord.py --out "$RUNNER_TEMP/cord-data"
+          python "$RUNNER_TEMP/cord-before/cord_eval.py" --data "$RUNNER_TEMP/cord-data" --ocr-cache "$RUNNER_TEMP/cord-ocr" --output "$RUNNER_TEMP/before.json"
+          python cord_eval.py --data "$RUNNER_TEMP/cord-data" --ocr-cache "$RUNNER_TEMP/cord-ocr" --output "$RUNNER_TEMP/after.json"
+          python compare_cord.py "$RUNNER_TEMP/before.json" "$RUNNER_TEMP/after.json" | tee "$RUNNER_TEMP/cord-amount-comparison.md" "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cord-amount-comparison
+          path: ${{ runner.temp }}/cord-amount-comparison.md
