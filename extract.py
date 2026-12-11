@@ -36,7 +36,7 @@ def verify(text):
     return {"status": "review" if errors else "accepted", "fields": fields, "errors": errors}
 
 
-def read_document(path):
+def read_document(path, *, receipt_ocr=False):
     if path.suffix.lower() == ".txt":
         return path.read_text(encoding="utf-8")
     ocr = subprocess.run(
@@ -45,15 +45,23 @@ def read_document(path):
     )
     if ocr.returncode:
         raise RuntimeError("OCR failed: " + ocr.stderr)
+    if receipt_ocr:
+        from receipt_ocr import read_receipt
+
+        try:
+            return read_receipt(path, ocr.stdout)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
+            raise RuntimeError("receipt OCR failed") from error
     return ocr.stdout
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("document", type=Path)
+    parser.add_argument("--receipt-ocr", action="store_true")
     args = parser.parse_args()
     try:
-        result = verify(read_document(args.document))
+        result = verify(read_document(args.document, receipt_ocr=args.receipt_ocr))
     except RuntimeError as error:
         parser.exit(1, str(error))
     print(json.dumps(result, sort_keys=True))

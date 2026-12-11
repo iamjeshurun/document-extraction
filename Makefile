@@ -13,7 +13,7 @@ m3: m2
 # Functional check of the real-document evaluation on synthetic CORD-format receipts (no download).
 .PHONY: m3-real
 m3-real: m3
-	OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 python3 -m unittest test_cord test_amounts
+	OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 python3 -m unittest test_cord test_amounts test_receipt_ocr
 
 # Real receipts: fetch the pinned CORD v2 test split (needs pyarrow), then score both extractors.
 .PHONY: cord-data cord
