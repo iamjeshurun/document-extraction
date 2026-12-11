@@ -54,7 +54,8 @@ def train():
 
     def predict(labels):
         with torch.inference_mode():
-            return [(FIELDS[i], float(prob)) for prob, i in model(encode(labels)).softmax(dim=1).max(dim=1)]
+            confidence, indices = model(encode(labels)).softmax(dim=1).max(dim=1)
+            return [(FIELDS[index], prob) for index, prob in zip(indices.tolist(), confidence.tolist())]
 
     return predict
 
